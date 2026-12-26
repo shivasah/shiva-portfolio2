@@ -3,7 +3,7 @@
 /* Every top-level Agent Management chapter occupies at least one viewport.
    Existing taller/sticky chapters keep their larger heights. */
 body.page-case-agent main > section {
-  width: 100vw !important;
+  width: 100% !important;
   max-width: 100% !important;
   min-height: 100svh !important;
   box-sizing: border-box !important;
